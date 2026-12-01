@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dbw028g547q5k"]
+
+[ext_resource type="Script" uid="uid://bmeltmij5ag1o" path="res://enemies.gd" id="1_5rkbg"]
+[ext_resource type="PackedScene" uid="uid://b0gvx7lnqrwhv" path="res://enemy50.tscn" id="1_fqt3r"]
+[ext_resource type="PackedScene" uid="uid://cjfuvmfngmjs7" path="res://enemy20.tscn" id="2_5rkbg"]
+[ext_resource type="PackedScene" uid="uid://ckprs3s2febw0" path="res://enemy35.tscn" id="3_1v8mu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kf44u"]
+font_size = 150
+
+[node name="enemies" type="Area2D" unique_id=932191424]
+script = ExtResource("1_5rkbg")
+hspeed = 100.0
+
+[node name="enemies50" parent="." unique_id=1893081891 instance=ExtResource("1_fqt3r")]
+
+[node name="enemies35_1" parent="." unique_id=457689305 instance=ExtResource("1_fqt3r")]
+position = Vector2(0, 39)
+
+[node name="enemies35_2" parent="." unique_id=382177791 instance=ExtResource("2_5rkbg")]
+position = Vector2(-1, 156)
+
+[node name="enemies20_1" parent="." unique_id=1923665617 instance=ExtResource("3_1v8mu")]
+position = Vector2(0, 119)
+
+[node name="enemies20_2" parent="." unique_id=1782226613 instance=ExtResource("3_1v8mu")]
+position = Vector2(0, 79)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=903448280]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=244954244]
+offset_right = 1155.0
+offset_bottom = 371.0
+label_settings = SubResource("LabelSettings_kf44u")
+horizontal_alignment = 1
+vertical_alignment = 1

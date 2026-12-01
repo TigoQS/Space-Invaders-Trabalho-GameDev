@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dg0wwecjm3ap0"]
+
+[ext_resource type="Script" uid="uid://b546c465kbmp7" path="res://enemies_projectiles.gd" id="1_7vcl3"]
+[ext_resource type="Texture2D" uid="uid://ceehn57f1mgt4" path="res://laserBullet.png" id="2_odb3j"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1xksm"]
+radius = 1.8867925
+height = 58.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_qturf"]
+font_size = 150
+outline_size = 35
+outline_color = Color(0, 0, 0, 1)
+
+[node name="enemies_projectiles" type="Area2D" unique_id=1924994234]
+scale = Vector2(0.53, 0.53)
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_7vcl3")
+speed = 500.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1373693953]
+modulate = Color(18.892157, 0, 0, 1)
+scale = Vector2(-1, -1)
+texture = ExtResource("2_odb3j")
+offset = Vector2(113.935, 76.41)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=900269686]
+shape = SubResource("CapsuleShape2D_1xksm")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1095809499]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=899897405]
+anchors_preset = -1
+anchor_right = 0.059977636
+anchor_bottom = 0.030864198
+offset_right = 1084.9058
+offset_bottom = 371.0
+size_flags_horizontal = 6
+size_flags_vertical = 6
+label_settings = SubResource("LabelSettings_qturf")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

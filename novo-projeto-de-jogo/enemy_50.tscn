@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://wdlasvlw5gxo"]
+
+[ext_resource type="Texture2D" uid="uid://6afu522q1dtf" path="res://yellow.png" id="1_dare2"]
+[ext_resource type="Script" uid="uid://b1avxx4tnvyfh" path="res://enemy_50.gd" id="1_l5f88"]
+[ext_resource type="Script" uid="uid://dpn6wsk6hmonx" path="res://enemy_object_pool.gd" id="3_l5f88"]
+[ext_resource type="PackedScene" uid="uid://dg0wwecjm3ap0" path="res://enemies_projectiles.tscn" id="4_gbdrq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kf44u"]
+size = Vector2(40, 32)
+
+[node name="enemy50" type="Area2D" unique_id=1641750881 node_paths=PackedStringArray("pool")]
+collision_layer = 2
+script = ExtResource("1_l5f88")
+pool = NodePath("ObjectPool2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=109631212]
+texture = ExtResource("1_dare2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1100689057]
+shape = SubResource("RectangleShape2D_kf44u")
+
+[node name="ObjectPool2" type="Node" parent="." unique_id=1202036969]
+script = ExtResource("3_l5f88")
+object_scene = ExtResource("4_gbdrq")
+pool_size = 1
+metadata/_custom_type_script = "uid://dpn6wsk6hmonx"

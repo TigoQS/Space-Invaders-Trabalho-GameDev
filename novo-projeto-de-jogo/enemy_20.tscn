@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bo2c7a25obwkd"]
+
+[ext_resource type="Texture2D" uid="uid://dfavxlkaa7dj8" path="res://red.png" id="1_817he"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kf44u"]
+size = Vector2(40, 28)
+
+[node name="enemy20" type="Area2D" unique_id=1641750881]
+collision_layer = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=109631212]
+texture = ExtResource("1_817he")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1100689057]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_kf44u")

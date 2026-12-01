@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b0gvx7lnqrwhv"]
+
+[ext_resource type="PackedScene" uid="uid://wdlasvlw5gxo" path="res://enemy_50.tscn" id="1_8gsdm"]
+
+[node name="enemies50" type="Area2D" unique_id=1893081891]
+
+[node name="enemy50" parent="." unique_id=1641750881 instance=ExtResource("1_8gsdm")]
+position = Vector2(-225, 0)
+
+[node name="enemy51" parent="." unique_id=1409364499 instance=ExtResource("1_8gsdm")]
+position = Vector2(-175, 0)
+
+[node name="enemy52" parent="." unique_id=1850499372 instance=ExtResource("1_8gsdm")]
+position = Vector2(-125, 0)
+
+[node name="enemy53" parent="." unique_id=633582345 instance=ExtResource("1_8gsdm")]
+position = Vector2(-75, 0)
+
+[node name="enemy54" parent="." unique_id=2103160408 instance=ExtResource("1_8gsdm")]
+position = Vector2(-25, 0)
+
+[node name="enemy55" parent="." unique_id=1954270502 instance=ExtResource("1_8gsdm")]
+position = Vector2(25, 0)
+
+[node name="enemy56" parent="." unique_id=650285051 instance=ExtResource("1_8gsdm")]
+position = Vector2(75, 0)
+
+[node name="enemy57" parent="." unique_id=1441933965 instance=ExtResource("1_8gsdm")]
+position = Vector2(125, 0)
+
+[node name="enemy58" parent="." unique_id=624236846 instance=ExtResource("1_8gsdm")]
+position = Vector2(175, 0)
+
+[node name="enemy59" parent="." unique_id=2124347742 instance=ExtResource("1_8gsdm")]
+position = Vector2(225, 0)

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ckprs3s2febw0"]
+
+[ext_resource type="PackedScene" uid="uid://dksxswt2trtjk" path="res://enemy_35.tscn" id="1_ahmf0"]
+
+[node name="enemies35" type="Area2D" unique_id=1923665617]
+
+[node name="enemy35" parent="." unique_id=1641750881 instance=ExtResource("1_ahmf0")]
+position = Vector2(-225, 0)
+
+[node name="enemy36" parent="." unique_id=913029713 instance=ExtResource("1_ahmf0")]
+position = Vector2(-175, 0)
+
+[node name="enemy37" parent="." unique_id=1589359264 instance=ExtResource("1_ahmf0")]
+position = Vector2(-125, 0)
+
+[node name="enemy38" parent="." unique_id=136912295 instance=ExtResource("1_ahmf0")]
+position = Vector2(-75, 0)
+
+[node name="enemy39" parent="." unique_id=1922924785 instance=ExtResource("1_ahmf0")]
+position = Vector2(-25, 0)
+
+[node name="enemy40" parent="." unique_id=1315370786 instance=ExtResource("1_ahmf0")]
+position = Vector2(25, 0)
+
+[node name="enemy41" parent="." unique_id=420424298 instance=ExtResource("1_ahmf0")]
+position = Vector2(75, 0)
+
+[node name="enemy42" parent="." unique_id=39225253 instance=ExtResource("1_ahmf0")]
+position = Vector2(125, 0)
+
+[node name="enemy43" parent="." unique_id=70864978 instance=ExtResource("1_ahmf0")]
+position = Vector2(175, 0)
+
+[node name="enemy44" parent="." unique_id=2000468677 instance=ExtResource("1_ahmf0")]
+position = Vector2(225, 0)

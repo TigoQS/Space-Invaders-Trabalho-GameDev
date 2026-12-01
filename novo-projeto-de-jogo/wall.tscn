@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cwpwd03dli83"]
+
+[ext_resource type="PackedScene" uid="uid://cfev0tnssfc4t" path="res://wall_part.tscn" id="1_xxgf6"]
+
+[node name="wall" type="Area2D" unique_id=533966365]
+position = Vector2(-20, -38)
+
+[node name="wall_part5" parent="." unique_id=2084970068 instance=ExtResource("1_xxgf6")]
+
+[node name="wall_part3" parent="." unique_id=883765941 instance=ExtResource("1_xxgf6")]
+position = Vector2(0, 19)
+
+[node name="wall_part" parent="." unique_id=388028847 instance=ExtResource("1_xxgf6")]
+position = Vector2(20, 19)
+
+[node name="wall_part2" parent="." unique_id=484884627 instance=ExtResource("1_xxgf6")]
+position = Vector2(40, 19)
+
+[node name="wall_part4" parent="." unique_id=1299754732 instance=ExtResource("1_xxgf6")]
+position = Vector2(20, 0)
+
+[node name="wall_part6" parent="." unique_id=427952657 instance=ExtResource("1_xxgf6")]
+position = Vector2(0, 38)
+
+[node name="wall_part7" parent="." unique_id=1883089611 instance=ExtResource("1_xxgf6")]
+position = Vector2(20, 38)
+
+[node name="wall_part8" parent="." unique_id=2074440786 instance=ExtResource("1_xxgf6")]
+position = Vector2(40, 38)
+
+[node name="wall_part9" parent="." unique_id=117245233 instance=ExtResource("1_xxgf6")]
+position = Vector2(40, 57)
+
+[node name="wall_part10" parent="." unique_id=1227902179 instance=ExtResource("1_xxgf6")]
+position = Vector2(-20, 57)
+
+[node name="wall_part11" parent="." unique_id=1213362627 instance=ExtResource("1_xxgf6")]
+position = Vector2(-20, 38)
+
+[node name="wall_part12" parent="." unique_id=532855466 instance=ExtResource("1_xxgf6")]
+position = Vector2(-20, 19)

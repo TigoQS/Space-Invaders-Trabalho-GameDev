@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ddgrgm1460yrn"]
+
+[ext_resource type="PackedScene" uid="uid://766jsikflxl" path="res://player.tscn" id="1_1oj5k"]
+[ext_resource type="PackedScene" uid="uid://dbw028g547q5k" path="res://enemies.tscn" id="2_yx7mw"]
+[ext_resource type="PackedScene" uid="uid://cwpwd03dli83" path="res://wall.tscn" id="3_ykeeq"]
+
+[node name="MainGame" type="Node" unique_id=1854236590]
+
+[node name="player" parent="." unique_id=352112870 instance=ExtResource("1_1oj5k")]
+position = Vector2(585, 565)
+
+[node name="enemies" parent="." unique_id=932191424 instance=ExtResource("2_yx7mw")]
+position = Vector2(586, 119)
+
+[node name="wall2" parent="." unique_id=533966365 instance=ExtResource("3_ykeeq")]
+position = Vector2(292, 410)
+
+[node name="wall" parent="." unique_id=539459059 instance=ExtResource("3_ykeeq")]
+position = Vector2(565, 410)
+
+[node name="wall3" parent="." unique_id=1879444087 instance=ExtResource("3_ykeeq")]
+position = Vector2(838, 410)

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://766jsikflxl"]
+
+[ext_resource type="Texture2D" uid="uid://byummf7mht4t" path="res://player.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://ct4e5pj23sb1b" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://duu0jajc4cc22" path="res://object_pool.gd" id="3_hqtel"]
+[ext_resource type="PackedScene" uid="uid://by1hbucrx2abx" path="res://projectile.tscn" id="4_sweqy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kf44u"]
+size = Vector2(60, 24)
+
+[node name="player" type="Area2D" unique_id=352112870 node_paths=PackedStringArray("pool")]
+script = ExtResource("1_onrkg")
+hspeed = 300.0
+pool = NodePath("BulletPool")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=600483001]
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680540697]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_kf44u")
+
+[node name="BulletPool" type="Node" parent="." unique_id=1529854145]
+script = ExtResource("3_hqtel")
+object_scene = ExtResource("4_sweqy")
+pool_size = 10
+metadata/_custom_type_script = "uid://duu0jajc4cc22"

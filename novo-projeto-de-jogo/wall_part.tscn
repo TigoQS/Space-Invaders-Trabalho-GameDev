@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cfev0tnssfc4t"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_kf44u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qturf"]
+size = Vector2(17, 19)
+
+[node name="wall_part" type="Area2D" unique_id=2084970068]
+collision_layer = 2
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1102326359]
+modulate = Color(6.016344e-08, 0.4473799, 0.15927505, 1)
+position = Vector2(10.000001, 9.5)
+scale = Vector2(20.000002, 19)
+texture = SubResource("CanvasTexture_kf44u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1602424733]
+position = Vector2(8.5, 9.5)
+shape = SubResource("RectangleShape2D_qturf")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
